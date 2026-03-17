@@ -22,7 +22,7 @@
 
 ### Тестирование
 
-
+<img width="1799" height="727" alt="Image" src="https://github.com/user-attachments/assets/37f9228f-469a-4582-92be-d31a4c8f029c" />
 
 ## Задание 2
 
@@ -42,3 +42,4 @@
 6)Выводим самую короткую строку
 
 ### Тестирование
+<img width="1719" height="729" alt="Image" src="https://github.com/user-attachments/assets/d55ff8ef-6cbe-4b71-af6a-45a61468f4fa" />
